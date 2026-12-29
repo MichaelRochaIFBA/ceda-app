@@ -1,0 +1,64 @@
+
+> ceda-app@1.0.0 test
+> jest --verbose --runInBand
+
+PASS __tests__/appFlow.test.tsx
+  CEDA Mobile - Fluxo Real e Interações das Telas (RNTL)
+    ✓ percorre as 6 etapas completas e exige confirmação explícita na revisão (RF-06) (273 ms)
+    ✓ permite voltar do estado de conclusão ao resumo sem perder as escolhas (23 ms)
+    ✓ tocar em "Alterar" leva à etapa correta, preserva demais respostas e exige nova confirmação após concluir (38 ms)
+    ✓ permite selecionar, remover ou pular a imagem simulada na etapa 4 (27 ms)
+    ✓ mantém estado coerente ao voltar e avançar entre etapas (47 ms)
+    ✓ voltar pelo cabeçalho no estado concluído retorna ao resumo sem sair da etapa 6 (21 ms)
+    ✓ cada controle "Alterar" navega para a etapa correta (serviço, situação, gravidade, imagem e local) (62 ms)
+    ✓ exibe controles e indicadores acessíveis corretos, incluindo serviço desativado e ausência de GPS (10 ms)
+    ✓ reiniciar limpa todas as escolhas e retorna à tela inicial (21 ms)
+    ✓ todos os controles "Alterar" têm papel de botão, rótulo claro e área mínima >= 48 × 48 sem hitSlop (9 ms)
+    ✓ usa ícone de saúde neutro na etapa 2 e ícones coerentes nas situações da etapa 3, ocultos para leitores de tela (23 ms)
+    ✓ verifica dimensões mínimas declaradas (>= 48) sem hitSlop para os demais controles acionáveis nas 6 etapas (RNF-06) (34 ms)
+
+PASS __tests__/validation.test.ts
+  CEDA Mobile - Validação Real de Etapas (validateFlowStep)
+    ✓ Etapa 1 (Início): sempre permite avançar para a demonstração
+    ✓ Etapa 2 (Atendimento): bloqueia avanço se nenhum serviço for selecionado
+    ✓ Etapa 2 (Atendimento): permite avanço quando SAMU demonstração está selecionado (1 ms)
+    ✓ Etapa 3 (Detalhes): bloqueia avanço se situação e gravidade estiverem vazias
+    ✓ Etapa 3 (Detalhes): bloqueia avanço se faltar apenas situação
+    ✓ Etapa 3 (Detalhes): bloqueia avanço se faltar apenas gravidade
+    ✓ Etapa 3 (Detalhes): permite avanço quando ambas as escolhas estão feitas
+    ✓ Etapa 4 (Imagem): permite avançar com ou sem imagem (etapa opcional)
+    ✓ Etapas 5 e 6: permitem avançar sem impedimentos (1 ms)
+
+PASS __tests__/flowState.test.ts
+  CEDA Mobile - Redutor Real do Fluxo (DemoFlowContext)
+    ✓ deve inicializar com todos os campos nulos ou falsos (estado limpo) (1 ms)
+    ✓ deve registrar a escolha do atendimento SAMU em memória
+    ✓ deve registrar situação e gravidade percebida preservando o serviço
+    ✓ deve alternar e definir explicitamente a imagem simulada sem afetar outros campos
+    ✓ deve confirmar localização fictícia sem concluir o fluxo automaticamente (1 ms)
+    ✓ deve concluir somente com COMPLETE_FLOW e voltar ao resumo com REOPEN_REVIEW preservando escolhas
+    ✓ deve invalidar completed ao editar qualquer resposta após concluir (RF-06)
+    ✓ deve reiniciar completamente o estado ao acionar RESET_FLOW
+
+PASS __tests__/accessibility.test.ts
+  CEDA Mobile - Contraste WCAG 2.1 AA, Alvos de Toque e Mensagens
+    ✓ constante mínima de alvo de toque deve ser >= 48 unidades lógicas
+    Razões de contraste calculadas sobre as cores reais do tema
+      ✓ texto primário sobre fundo deve atingir >= 4.5:1
+      ✓ texto secundário sobre fundo deve atingir >= 4.5:1 (1 ms)
+      ✓ texto de aviso acadêmico sobre cartão amarelo-claro deve atingir >= 4.5:1
+      ✓ texto do selo DEMO sobre fundo âmbar deve atingir >= 4.5:1
+      ✓ texto de conclusão sobre cartão verde deve atingir >= 4.5:1
+      ✓ texto de erro sobre banner de validação deve atingir >= 4.5:1
+      ✓ texto branco sobre botão primário deve atingir >= 4.5:1
+      ✓ texto azul dos botões Alterar sobre fundo azul-claro deve atingir >= 4.5:1
+      ✓ texto do badge Selecionado deve atingir >= 4.5:1 (1 ms)
+    Conformidade de mensagens de simulação acadêmica
+      ✓ banner inferior explicita simulação acadêmica e nenhum envio real
+      ✓ localização de exemplo explicita caráter fictício e ilustrativo
+
+Test Suites: 4 passed, 4 total
+Tests:       41 passed, 41 total
+Snapshots:   0 total
+Time:        1.424 s, estimated 6 s
+Ran all test suites.
