@@ -46,4 +46,6 @@ As cópias dos arquivos de evidência foram organizadas sem metadados de imagem 
 
 ## Alcance
 
-Os resultados descrevem as ações percorridas nos aparelhos utilizados. A simulação de tablet representa uma configuração de navegador. Ampliação de fontes, conforto físico do toque e outras dimensões não foram medidos. A avaliação foi técnica e individual.
+Os resultados descrevem as ações percorridas nos aparelhos utilizados. A simulação de tablet representa uma configuração de navegador. Na verificação de 25/12, a ampliação de fontes, o conforto físico do toque e outras dimensões não foram medidos. A avaliação foi técnica e individual.
+
+As verificações posteriores de fonte maior e dos cenários 360 × 800 e 393 × 852 constam no [registro de fontes e dimensões](validacao_fontes_e_telas_2026-12-29.md).

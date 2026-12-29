@@ -37,9 +37,9 @@ O requisito RNF-06 considera os controles acionáveis das seis etapas. O código
 | --- | --- | --- |
 | RF-06 | Revisão, conclusão explícita e edição posterior | Atendido nos caminhos automatizados. |
 | RNF-03 | Rótulos e papéis no código, testes de interface e percursos com leitores | Atendido nos percursos registrados em [VoiceOver e TalkBack](registro_testes_multiplataforma_2026-12-25.md). |
-| RNF-04 | Execução em iPhone, Android e navegador com tablet simulado | Parcial. As dimensões de referência 360 × 800 e 393 × 852 dp não foram medidas. |
+| RNF-04 | Capturas de iPhone, Android, tablet e cenários 360 × 800 e 393 × 852 | Parcial. Os cenários foram registrados; a área útil nativa em dp não foi medida. |
 | RNF-06 | Estilos e teste de todos os controles acionáveis | Atendido nas dimensões declaradas. |
-| Ampliação de fontes | Escala ampliada nos sistemas móveis | Não medida nesta avaliação. |
+| A-10, ampliação de fontes | Percursos com fonte “Maior” no iPhone e Android | Parcial. As ações foram concluídas e algumas opções ficaram parcialmente visíveis. |
 | Contraste | Nove pares de cores reais do tema | Todos atingiram pelo menos 4,5:1. |
 
 Em 25/12/2026, quatro suítes aprovaram 41 testes. Em 29/12/2026, repeti a execução com runInBand e obtive 41 aprovações em quatro suítes. O TypeScript terminou sem erros nas duas execuções. Os registros de 29/12 estão em [testes](testes_automatizados_2026-12-29.txt) e [typecheck](typecheck_2026-12-29.txt).
@@ -54,3 +54,5 @@ Em 25/12/2026, quatro suítes aprovaram 41 testes. Em 29/12/2026, repeti a execu
 | flowState.test.ts | 8 | Estado inicial, escolhas, confirmação, reabertura e limpeza. |
 
 O comando npm run typecheck executa tsc --noEmit e verifica tipos sem gerar arquivos. Jest e React Native Testing Library executam a lógica e a renderização JavaScript com simulações de interfaces nativas. Os leitores de tela e os aparelhos foram examinados nos percursos manuais. A avaliação foi individual e não mediu compreensão com pessoas surdas ou operação de um serviço de emergência.
+
+Os resultados manuais e as capturas estão no [registro de fontes e dimensões](validacao_fontes_e_telas_2026-12-29.md).

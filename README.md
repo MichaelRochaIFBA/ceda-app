@@ -52,6 +52,8 @@ Em 25/12/2026, percorri o fluxo com VoiceOver no iPhone 15 Pro e TalkBack no Gal
 - [Registro multiplataforma e capturas](docs/evidencias/registro_testes_multiplataforma_2026-12-25.md)
 - [Auditoria técnica](docs/evidencias/auditoria_tecnica_ceda.md)
 
+As verificações de 29/12/2026 com fonte maior e as capturas dos cenários 360 × 800 e 393 × 852 estão no [registro de fontes e dimensões](docs/evidencias/validacao_fontes_e_telas_2026-12-29.md). As fichas registram opções parcialmente visíveis, com conclusão do fluxo nos dois aparelhos.
+
 ## Estrutura
 
 | Caminho | Responsabilidade |
